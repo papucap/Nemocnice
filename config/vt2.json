@@ -1,0 +1,7 @@
+{"nazev": "VT2", "dny": 7, "na_smenu": 1, "bez_noc_pak_den": true, "lekari": [
+  {"jmeno": "Adam", "volno": [1, 3]},
+  {"jmeno": "Barbora", "jen_vsedni": true},
+  {"jmeno": "Cyril", "jen": "N"},
+  {"jmeno": "David", "min_smen": 2},
+  {"jmeno": "Eva", "max_smen": 3}
+]}

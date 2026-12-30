@@ -1,0 +1,12 @@
+{"nazev": "O4V", "dny": 28, "den_vsedni": 3, "noc_vsedni": 2, "den_vikend": 2, "noc_vikend": 2, "lekari": [
+  {"jmeno": "Adam", "volno": [8, 9, 10, 11, 12, 13, 14]},
+  {"jmeno": "Barbora", "volno": [1, 8, 15]},
+  {"jmeno": "Cyril", "jen_rozsah": [[1, 14, "D"]]},
+  {"jmeno": "David", "max_smen": 8},
+  {"jmeno": "Eva", "jen_vikend_s": ["Filip"]},
+  {"jmeno": "Filip"},
+  {"jmeno": "Gabriela", "max_v_rade": 3},
+  {"jmeno": "Hana", "min_denni_tydne": 1},
+  {"jmeno": "Ivan", "pref": "N"},
+  {"jmeno": "Jana", "pref": "D"}
+]}

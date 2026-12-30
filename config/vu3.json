@@ -1,0 +1,10 @@
+{"nazev": "VU3", "dny": 7, "na_smenu": 2, "potreba_kval": {"chirurgie": 1}, "lekari": [
+  {"jmeno": "Adam", "kval": ["chirurgie"]},
+  {"jmeno": "Barbora", "kval": ["chirurgie"], "nesmi_s": ["Cyril"]},
+  {"jmeno": "Cyril", "kval": ["chirurgie"]},
+  {"jmeno": "David", "musi_s": ["Adam", "Gabriela"]},
+  {"jmeno": "Eva", "volno": [2, 4]},
+  {"jmeno": "Filip", "jen_vsedni": true},
+  {"jmeno": "Gabriela", "kval": ["chirurgie", "intenzivni"], "bez_dvojite_nocni": true},
+  {"jmeno": "Hana", "kval": ["anesteziologie"], "jen": "D"}
+]}
